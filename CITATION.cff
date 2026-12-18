@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research prototype, please cite it as below."
+title: "SSCE: Synchronized Self-Changing Encryption"
+type: software
+version: 0.1.0
+date-released: 2026-12-18
+authors:
+  - family-names: Sawant
+    given-names: Sarthak
